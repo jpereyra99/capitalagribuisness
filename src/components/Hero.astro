@@ -3,15 +3,6 @@ import { Image } from "astro:assets";
 import logoBienvenido from "../assets/logoBienvenido.png";
 import logoHero from "../assets/logoHero.png";
 
-import video1 from "/videos/01.mov";
-import video2 from "/videos/02.mov";
-import video3 from "/videos/03.mov";
-import video4 from "/videos/04.mov";
-import video5 from "/videos/05.mov";
-
-import video6 from "/videos/CoberturaRiesgos.mov";
-import video7 from "/videos/gestionRiesgo.mov";
-
 import VideoSequencer from "./VideoSequencer";
 
 import video1I from "/videos/Identification.mov";
@@ -49,25 +40,25 @@ const videoListEn = [
 
 const videoList = [
   {
-    src: video1,
+    src: "/videos/01.mov",
   },
   {
-    src: video2,
+    src: "/videos/02.mov",
   },
   {
-    src: video3,
+    src: "/videos/03.mov",
   },
   {
-    src: video4,
+    src: "/videos/04.mov",
   },
   {
-    src: video5,
+    src: "/videos/05.mov",
   },
   {
-    src: video6,
+    src: "/videos/CoberturaRiesgos.mov",
   },
   {
-    src: video7,
+    src: "/videos/gestionRiesgo.mov",
   },
 ];
 const { lang } = Astro.props;
