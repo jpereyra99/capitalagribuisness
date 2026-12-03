@@ -12,20 +12,20 @@
   "hero_finanzas": "FINANCIAL MARKETS",
   "hero_bienvenido": "Welcome to Capital & Agribusiness",
   "hero_bienvenido_desc": "We are a group of professionals with many years of experience, with a broad and analytical background, dedicated to advisory services in Capital Markets, Financial Investments, and Agricultural Markets. We work with highly reputable Custodians, providing the utmost security and transparency for our Clients.",
-  "footer_derechos": "All Rights Reserved 2012 - 2025",
+  "footer_derechos": "All Rights Reserved 2012 - 2026",
   "footer_derechos2": "The content is for informational purposes only. The information or news presented is not a proposal or offer, nor a confirmation of any transaction, and may not be construed as such. The issuer accepts no liability for errors, omissions, or misinterpretations regarding the content of this site and/or the news provided.",
 
   "finanzas_titulo": "OUR SERVICES IN FINANCE",
   "finanzas_subtitulo": "For Individuals, Businesses & Corporations.",
   "finanzas_asesoramiento_titulo": "FINANCIAL MARKETS ADVISORY",
   "finanzas_asesoramiento_text": "Advice on the Local and Global Financial Market. Tactical & Strategic Investment Advice. Investment Portfolio Advice. Analysis of Investment Funds, both Mutual Funds and Alternative Investments.",
-  "finanzas_financiaciones_titulo": "FINANCING",
+  "finanzas_financiaciones_titulo": "ADVISORY ON FINANCING",
   "finanzas_financiaciones_text": "Financing through the capital market ecosystem. Stock Market REPOs & Lending. Check Discounting (Guaranteed / Not Guaranteed). Promissory Notes. Electronic Credit Invoices.",
   "finanzas_inversiones_titulo": "REAL ESTATE INVESTMENTS",
   "finanzas_inversiones_text": "Opportunities in the real estate sector. Purchase, sale, rental, and development of real estate properties with the goal of generating profit through appreciation in property values or rental income. Financial Investments backed by Real Estate Assets.",
   "finanzas_productos_titulo": "STRUCTURED PRODCUTS INVESTMENTS",
   "finanzas_productos_text": "Development of financial products that seek to increase profitability while reducing risks, improving and optimizing the risk/benefit ratio.",
-  "finanzas_servicios_titulo": "TRANSACTIONAL SERVICES AND CASH MANAGEMENT",
+  "finanzas_servicios_titulo": "ADVISORY ON TRANSACTIONAL SERVICES AND CASH MANAGEMENT",
   "finanzas_servicios_text": "Cash Flow Management & Advice.",
   "finanzas_estructuras_titulo": "LEGAL STRUCTURES FOR INVESTMENT & PLANNING",
   "finanzas_estructuras_text": "Trusts. Financial Planning. Succession Planning. ",
@@ -39,7 +39,7 @@
   "agro_asesoramiento_titulo": "ADVISORY IN AGRICULTURAL MARKETS",
   "agro_asesoramiento_text": "In a volatile and high-risk market, with increasing participants from both inside and outside the sector, we provide strategic advice so you can decide when, how, and where to buy or sell.",
 
-  "agro_financiaciones_titulo": "GRAINS PRICE HEDGING STRATEGIES",
+  "agro_financiaciones_titulo": "ADVISORY ON GRAINS PRICE HEDGING STRATEGIES",
   "agro_financiaciones_text": "Strategies Analysis and Development to Protect Final Sales Prices.",
 
   "agro_servicios_titulo": "FINANCING & CASH MANAGEMENT",
@@ -48,7 +48,7 @@
   "agro_banca_titulo": "CARBON CREDITS / RENEWABLE ENERGY",
   "agro_banca_text": "Carbon footprint reduction. Certification, development, and registration of carbon credit generation projects. Carbon credit marketing.",
 
-  "agro_inversiones_titulo": "FUTURES AND OPTIONS MARKET",
+  "agro_inversiones_titulo": "ADVISORY ON FUTURES AND OPTIONS MARKET",
 
   "agro_granos_titulo": "GRAIN MARKETING",
   "agro_granos_text": "We offer trading in various markets: physical and futures markets in Argentina, the FOB market, and the international futures market. We provide execution, administration, and clearing services through one of the most reputable, experienced, and long-standing firms in the market.",
